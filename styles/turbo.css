@@ -64,15 +64,15 @@ table {
 }
 
 /***   UNIVERSAL STYLES   ***/
+body {
+    background-image: url("../images/turbo_assets/halftone.jpg");
+    background-position: center;
+}
 
 main {
-    background-image: url("..images/turbo_assets/halftone.jpg");
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
     font-family: var(--main-font);
-    font-size: 1rem;
-    color: var(--white);
+    font-size: 1.5rem;
+    color: var(--black);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -83,35 +83,30 @@ main {
     border: 6px var(--blue) double;
 }
 
+header { 
+    padding: 0;
+    margin: 0;
+}
+
 img {
     width: 75vw;
     height: auto;
     max-width: 80%;
+    padding: 0;
+    margin: 0;
 }
 
-#art {
+#little_img {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     align-items: center;
     justify-content: center;
 }
 
-#zeus {
-    grid-area: 1 / 1;
-}
-
-#arms {
-    grid-area: 2 / 3;
-}
-
-#skele {
-    grid-area: 3 / 1;
-}
-
-#t_a {
-    grid-area: 4 / span 3;
-    justify-self: center;
-    align-self: center;
+#middle, #plot {
+    background-color: var(--white);
+    border: 3px var(--black) solid;
+    padding: 10px;
 }
 
 
