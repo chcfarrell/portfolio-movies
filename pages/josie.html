@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width:device-width, initial-scale=1.0"> 
         <meta name="author" content="Cristopher Farrell">
-        <meta name="description" content="A summary of the film Turbo Kid.">
+        <meta name="description" content="A mock merch site for the fictional band Josie and the Pussycats.">
         <meta name="robots" content="index, follow">
         <title>Josie & the Pussycats | Farrell</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,32 +15,76 @@
     <body>
         <main>
             <header>
-                <h1>Josie & the Pussycats</h1>
+                <h1>JOSIE AND THE PUSSYCATS</h1>
             </header>
-            <div id="middle">
-                <div id="r_r_r">
-                    <p>Rating | PG-13</p>
-                    <p>Runtime | 1h 38m</p>
-                    <p>Release Date | 04.06.2001</p>
+            <section id="top">
+                <div class="topnav">
+                    <a href="#home" class="active">Home</a>
+                    <div id="myLinks">
+                    <a href="#merch">Merch</a>
+                    <a href="#music">Music</a>
+                    <a href="#about">About</a>
+                    </div>
+                    <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                        <i class="fa fa-bars"></i>
+                    </a>
                 </div>
-                <img src="../images/josie_assets/pussycats_names.png" alt="Gals w their names and instruments.">
-                <div id="w_d">
-                    <p>Writers | Harry Elfont, Deborah Kaplan</p>
-                    <p>Directors | Harry Elfont, Deborah Kaplan</p>
+                <div id="search">
+                    <input type="text" placeholder="Search..">
                 </div>
-            </div>
-            <img class="glam_shot" src="../images/josie_assets/josie_glam_shot.png" alt="Josie, Mel, and Val with a pink background.">
-            <div id="plot">
-                <p>
-                    Plot | Josie, Melody and Val are three small-town girl musicians determined to take their rock band out of their garage and straight to the top, 
-                    while remaining true to their look, style and sound. They get a record deal which brings fame and fortune but soon realize they are pawns of 
-                    two people who want to control the youth of America.
-                </p>
-            </div>
-        </main>
+//ADD shopping cart icon
+                <div class="video" id="music">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/d_fs4ESghm4?si=QGDTa5V0riXsXvRr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="about" id="about">
+                    <h2>ABOUT</h2>
+                    <p>A girl band, suddenly and inexplicably thrown into the spotlight with a number one hit, find themselves in the middle of a conspiracy to manipulate the public by delivering subliminal messages through pop music.</p>
+                </div>
+            </section>
+            <section id="merch">
+                <ul>
+                    <li>
+                        <a href="#"><img src="../images/josie_assets/josie_album_front.jpg" alt="Josie & the Pussycats Album"></a>
+                        <p>Album</p>
+                        <p>$Price</p>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/josie_assets/josie_album_back.jpg" alt="Josie & the Pussycats Album, but it's the back"></a>
+                        <p>The Same Album</p>
+                        <p>$Price</p>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/josie_assets/josie_cd.jpg" alt="Josie & the Pussycats CD"></a>
+                        <p>CD</p>
+                        <p>$Price</p>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/josie_assets/josie-poster.jpg" alt="Josie & the Pussycats Poster"></a>
+                        <p>Poster</p>
+                        <p>$Price</p>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/josie_assets/josie_coasters.jpg" alt="Josie & the Pussycats Coasters"></a>
+                        <p>Coasters</p>
+                        <p>$Price</p>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/josie_assets/josie_notebook.jpg" alt="Josie & the Pussycats Notebook"></a>
+                        <p>Notebook</p>
+                        <p>$Price</p>
+                    </li>
+                    <li>
+                        <a href="#"><img src="../images/josie_assets/dujour_album.jpg" alt="DuJour Album"></a>
+                        <p>DuJour Album</p>
+                        <p>$Price</p>
+                    </li>
+                </ul>
+            </section>
         <footer>
-            <p><cite>Josie and the Pussycats.</cite> The Movie Database, 2001, <a href="https://www.themoviedb.org/movie/19366-josie-and-the-pussycats?language=en-US">Website</a>. Accessed 27 July 2026.</p>
-            <a href="../index.html" class="button">Return to Main</a>
+            <img src="../images/icons /youtube.png" alt="Youtube icon">
+            <img src="../images/icons /facebook.png" alt="Facebook icon">
+            <img src="../images/icons /twitter-sign.png" alt="Twitter icon">
+            <img src="../images/icons /tumblr.png" alt="Tumblr icon">
         </footer>
     </body>
 </html>
