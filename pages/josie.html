@@ -9,82 +9,114 @@
         <title>Josie & the Pussycats | Farrell</title>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&family=Slackey&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Vast+Shadow&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
         <link rel="stylesheet" href="../styles/josie_styles.css">
     </head>
     <body>
         <main>
-            <header>
+            <header class="wrapper">
                 <h1>JOSIE AND THE PUSSYCATS</h1>
             </header>
-            <section id="top">
-                <div class="topnav">
-                    <a href="#home" class="active">Home</a>
-                    <div id="myLinks">
-                    <a href="#merch">Merch</a>
-                    <a href="#music">Music</a>
-                    <a href="#about">About</a>
+            <section id="top" class="pink-wrapper">
+                <div id="menu-search-cart">
+                    <div class="dropdown">
+                        <button class="dropbtn" onclick="myFunction()">
+                            <i class="fa fa-bars"></i>
+                        </button>
+                        <div class="dropdown-content" id="myDropdown">
+                            <a href="#about">About</a>
+                            <a href="#music">Music</a>
+                            <a href="#merch">Merch</a>
+                        </div>
                     </div>
-                    <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-                        <i class="fa fa-bars"></i>
-                    </a>
+                    <div id="search">
+                        <input type="text" placeholder="Search..">
+                    </div>
+                    <img src="../images/icons/cart_icon.png" alt="cart icon" class="icon" id="cart">
                 </div>
-                <div id="search">
-                    <input type="text" placeholder="Search..">
-                </div>
-//ADD shopping cart icon
                 <div class="video" id="music">
-                    <iframe width="560" height="315" src="https://www.youtube.com/embed/d_fs4ESghm4?si=QGDTa5V0riXsXvRr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <iframe id="music-video" src="https://www.youtube.com/embed/d_fs4ESghm4?si=QGDTa5V0riXsXvRr" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 </div>
                 <div class="about" id="about">
                     <h2>ABOUT</h2>
                     <p>A girl band, suddenly and inexplicably thrown into the spotlight with a number one hit, find themselves in the middle of a conspiracy to manipulate the public by delivering subliminal messages through pop music.</p>
                 </div>
             </section>
-            <section id="merch">
+            <section id="merch" class="wrapper">
+                <h2>MERCH</h2>
+                <div id="scroll-container">
                 <ul>
                     <li>
-                        <a href="#"><img src="../images/josie_assets/josie_album_front.jpg" alt="Josie & the Pussycats Album"></a>
+                        <a href="#"><img src="../images/josie_assets/josie_album_front.jpg" alt="Josie & the Pussycats Album" class="merch_img"></a>
                         <p>Album</p>
-                        <p>$Price</p>
+                        <p>$22</p>
                     </li>
                     <li>
-                        <a href="#"><img src="../images/josie_assets/josie_album_back.jpg" alt="Josie & the Pussycats Album, but it's the back"></a>
+                        <a href="#"><img src="../images/josie_assets/josie_album_back.jpg" alt="Josie & the Pussycats Album, but it's the back" class="merch_img"></a>
                         <p>The Same Album</p>
-                        <p>$Price</p>
+                        <p>$22</p>
                     </li>
                     <li>
-                        <a href="#"><img src="../images/josie_assets/josie_cd.jpg" alt="Josie & the Pussycats CD"></a>
+                        <a href="#"><img src="../images/josie_assets/josie_cd.jpg" alt="Josie & the Pussycats CD" class="merch_img"></a>
                         <p>CD</p>
-                        <p>$Price</p>
+                        <p>$20</p>
                     </li>
                     <li>
-                        <a href="#"><img src="../images/josie_assets/josie-poster.jpg" alt="Josie & the Pussycats Poster"></a>
+                        <a href="#"><img src="../images/josie_assets/josie-poster.jpg" alt="Josie & the Pussycats Poster" class="merch_img"></a>
                         <p>Poster</p>
-                        <p>$Price</p>
+                        <p>$18</p>
                     </li>
                     <li>
-                        <a href="#"><img src="../images/josie_assets/josie_coasters.jpg" alt="Josie & the Pussycats Coasters"></a>
+                        <a href="#"><img src="../images/josie_assets/josie_coasters.jpg" alt="Josie & the Pussycats Coasters" class="merch_img"></a>
                         <p>Coasters</p>
-                        <p>$Price</p>
+                        <p>$15</p>
                     </li>
                     <li>
-                        <a href="#"><img src="../images/josie_assets/josie_notebook.jpg" alt="Josie & the Pussycats Notebook"></a>
+                        <a href="#"><img src="../images/josie_assets/josie_notebook.jpg" alt="Josie & the Pussycats Notebook" class="merch_img"></a>
                         <p>Notebook</p>
-                        <p>$Price</p>
+                        <p>$10</p>
                     </li>
                     <li>
-                        <a href="#"><img src="../images/josie_assets/dujour_album.jpg" alt="DuJour Album"></a>
+                        <a href="#"><img src="../images/josie_assets/dujour_album.jpg" alt="DuJour Album" class="merch_img"></a>
                         <p>DuJour Album</p>
-                        <p>$Price</p>
+                        <p>$22</p>
                     </li>
                 </ul>
+                </div>
             </section>
-        <footer>
-            <img src="../images/icons /youtube.png" alt="Youtube icon">
-            <img src="../images/icons /facebook.png" alt="Facebook icon">
-            <img src="../images/icons /twitter-sign.png" alt="Twitter icon">
-            <img src="../images/icons /tumblr.png" alt="Tumblr icon">
+        </main>
+        <footer class="pink-wrapper">
+            <div id="footer-links">
+                <img src="../images/icons/youtube.png" alt="Youtube icon" class="icon">
+                <img src="../images/icons/facebook.png" alt="Facebook icon" class="icon">
+                <img src="../images/icons/twitter-sign.png" alt="Twitter icon" class="icon">
+                <img src="../images/icons/tumblr.png" alt="Tumblr icon" class="icon">
+            </div>
         </footer>
+        <script>
+            /* When the user clicks on the button, 
+            toggle between hiding and showing the dropdown content */
+            function myFunction() {
+            document.getElementById("myDropdown").classList.toggle("show");
+            }
+
+            // Close the dropdown if the user clicks outside of it
+            window.onclick = function(e) {
+            if (!e.target.matches('.dropbtn')) {
+            var myDropdown = document.getElementById("myDropdown");
+                if (myDropdown.classList.contains('show')) {
+                myDropdown.classList.remove('show');
+                }
+            }
+            }
+            
+            // Scroll button
+            const button = document.getElementById("slide");
+
+            button.onclick = () => {
+            document.getElementById("scroll-container").scrollLeft += 20;
+            };
+        </script>
     </body>
 </html>
