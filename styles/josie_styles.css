@@ -1,5 +1,5 @@
 /* CSS BY CRISTOPHER FARRELL */
-/* UPDATED 09.22.2026 */
+/* UPDATED 12.7.2026 */
 
 /*** CSS RESET ***/
 
@@ -123,6 +123,10 @@ table {
   display: block;
 }
 
+.hidden {
+    display: none;
+}
+
 /*** MOBILE FIRST STYLES ***/
  main { 
     font-family: var(--main-font);
@@ -161,7 +165,7 @@ table {
     padding: 1.5rem;
 }
 
- #top {
+#top {
     display: flex;
     flex-direction: column;
 }
