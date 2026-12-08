@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width:device-width, initial-scale=1.0"> 
+        <meta name="author" content="Cristopher Farrell">
+        <meta name="description" content="A summary of the film Turbo Kid.">
+        <meta name="robots" content="index, follow">
+        <title>The Menu | Farrell</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Mea+Culpa&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../styles/reservation.css">
+    </head>
+    <body>
+        <main>
+            <header>
+                <h1>Reserve a seat at <br><span id="hawthorn">Hawthorn Island</span></h1>
+            </header>
+            <div class="form">
+                <form method="post" action="reservation.php">
+                    <div>
+                        <label for="f-name">First Name</label><br>
+                        <input type="text" id="f-name" name="f-name" placeholder="First" required>
+                    </div>
+                    <div>
+                        <label for="l-name">Last Name</label><br>
+                        <input type="text" id="l-name" name="l-name" placeholder="Last" required>
+                    </div>
+                    <div>
+                        <label for="email">Email</label><br>
+                        <input type="email" id="email" name="email" placeholder="..." required>
+                    </div>
+                    <div>
+                        <label for="phone">Phone</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="###-###-####" required>
+                    </div>
+                    <div id="seat">
+                        <label for="seats">Number of seats</label><br>
+                        <input type="number" id="seats" name="seats" placeholder="..." required>
+                    </div>
+                    <div id="guest">
+                        <label for="guests">Names of people accompanying you</label><br>
+                        <textarea id="guests" name="guests" rows="4" cols="50" required placeholder="..."></textarea>
+                    </div>
+                    <div id="add">
+                        <label for="additional">Additional information we should know</label><br>
+                        <textarea id="additional" name="additional" rows="4" cols="50" placeholder="..."></textarea>
+                    </div>
+                    <br><input type="submit" value="SUBMIT" id="submit">
+                </form>
+            </div>
+        </main>
+        <footer>
+
+        </footer>
+    </body>
+</html>

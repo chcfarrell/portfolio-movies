@@ -1,0 +1,130 @@
+/* CSS BY CRISTOPHER FARRELL */
+/* UPDATED 12.07.2026 */
+
+/*** CSS RESET ***/
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/*** ROOT STYLES ***/
+:root {
+    --black: rgb(0, 0, 0);
+    --tan: rgb(250, 235, 215);
+    --main-font: "Fira Sans", sans-serif;
+    --title-font: "Mea Culpa", cursive;
+}
+
+/***   UNIVERSAL STYLES   ***/
+main {
+    background-image: url("../images/menu_assets/paper_texture_white.avif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 1.5rem;
+    margin: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--main-font);
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: var(--black);
+    border: 2px var(--black) solid;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 2.25rem;
+    padding-bottom: 2rem;
+}
+
+#hawthorn {
+    font-size: 2.75rem;
+    font-family: var(--title-font);
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(6, fit-content(100%));
+    gap: 1.5rem;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+}
+ #seat {
+    grid-area: 3 / span 2;
+ }
+
+ #guest {
+    grid-area: 4 / span 2;
+}
+
+ #add {
+    grid-area: 5 / span 2;
+ }
+
+#submit {
+    grid-area: 6 / span 2;
+    background: var(--black);
+    color: var(--tan);
+}
+
+textarea {
+    width: 100%;
+}
