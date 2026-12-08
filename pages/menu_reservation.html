@@ -18,36 +18,38 @@
                 <h1>Reserve a seat at <br><span id="hawthorn">Hawthorn Island</span></h1>
             </header>
             <div class="form">
-                <form method="post" action="reservation.php">
+                <form method="post" action="<?php echo $_SERVER['PHP_SELF']; ?>">
                     <div>
-                        <label for="f-name">First Name</label><br>
+                        <label for="f-name" class="required">First Name</label><br>
                         <input type="text" id="f-name" name="f-name" placeholder="First" required>
                     </div>
                     <div>
-                        <label for="l-name">Last Name</label><br>
+                        <label for="l-name" class="required">Last Name</label><br>
                         <input type="text" id="l-name" name="l-name" placeholder="Last" required>
                     </div>
                     <div>
-                        <label for="email">Email</label><br>
-                        <input type="email" id="email" name="email" placeholder="..." required>
+                        <label for="email" class="required">Email</label><br>
+                        <input type="email" id="email" name="email" placeholder="..." autocomplete="username" required>
                     </div>
                     <div>
-                        <label for="phone">Phone</label><br>
-                        <input type="tel" id="phone" name="phone" placeholder="###-###-####" required>
+                        <label for="phone" class="required">Phone</label><br>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9\-\+\(\)\s]+" placeholder="###-###-####" required>
                     </div>
                     <div id="seat">
-                        <label for="seats">Number of seats</label><br>
-                        <input type="number" id="seats" name="seats" placeholder="..." required>
+                        <label for="seats" class="required">Number of seats</label><br>
+                        <input type="number" min="1" id="seats" name="seats" placeholder="..." required>
                     </div>
                     <div id="guest">
                         <label for="guests">Names of people accompanying you</label><br>
-                        <textarea id="guests" name="guests" rows="4" cols="50" required placeholder="..."></textarea>
+                        <textarea id="guests" name="guests" rows="4" cols="50" placeholder="..."></textarea>
                     </div>
                     <div id="add">
                         <label for="additional">Additional information we should know</label><br>
                         <textarea id="additional" name="additional" rows="4" cols="50" placeholder="..."></textarea>
                     </div>
-                    <br><input type="submit" value="SUBMIT" id="submit">
+                    <div id="submit">
+                        <input type="submit" value="SUBMIT" id="sub-btn">
+                    </div>
                 </form>
             </div>
         </main>

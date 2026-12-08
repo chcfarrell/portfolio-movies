@@ -1,5 +1,5 @@
 /* CSS BY CRISTOPHER FARRELL */
-/* UPDATED 12.07.2026 */
+/* UPDATED 12.08.2026 */
 
 /*** CSS RESET ***/
 
@@ -96,6 +96,21 @@ h1 {
     font-family: var(--title-font);
 }
 
+/**    FORM STYLES    **/
+
+.required:after {
+    content:" *";
+    color: red;
+}
+
+input:invalid {
+    border: 1px solid red;
+}
+
+input:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--black);
+}
+
 form {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -107,6 +122,7 @@ form div {
     display: flex;
     flex-direction: column;
 }
+
  #seat {
     grid-area: 3 / span 2;
  }
@@ -119,12 +135,18 @@ form div {
     grid-area: 5 / span 2;
  }
 
-#submit {
-    grid-area: 6 / span 2;
-    background: var(--black);
-    color: var(--tan);
-}
-
 textarea {
     width: 100%;
+}
+
+#submit {
+    grid-area: 6 / span 2;
+    padding: 1.5rem 2rem;
+}
+
+#sub-btn {
+    padding: 1.5rem;
+    background: var(--black);
+    color: white;
+    border-radius: 1.5rem;
 }
