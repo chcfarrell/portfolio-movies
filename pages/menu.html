@@ -15,78 +15,62 @@
     <body>
         <main class="w3-container">
             <header>
-                <h1>The Menu</h1>
+                <h1>The Menu <span id="hawthorn">at Hawthorn Island</span></h1>
                 <p>Presented by Chef Slowik</p>
-            </header>
-            <div id="middle">
-                <div id="r_r_r">
-                    <p><span class="bolded">Rating |</span> R</p>
-                    <p><span class="bolded">Runtime |</span> 1h 47m</p>
-                    <p><span class="bolded">Release Date |</span> 11.18.2022</p>
-                </div>
-                <div id="w_d">
-                    <p><span class="bolded">Writers |</span> Seth Reiss, Will Tracy</p>
-                    <p><span class="bolded">Director |</span> Mark Mylod</p>
-                </div>
-            </div>
-            <div class="dishes">
-                <img class="mySlides" src="../images/menu_assets/amuse_bouche.png" alt="Amuse bouche - cucumber melon, milk snow, charred lace." style="width:100%;display:none">
-                <img class="mySlides" src="../images/menu_assets/first_course.jpeg" alt="The Island - consists of plants from around the island, rocks from the shore, and barely frozen, filtered seawater that continuously flavors the dish as it melts." style="width:100%">
-                <img class="mySlides" src="../images/menu_assets/breadless_bread_plate.jpg" alt="No bread, savory accompaniments." style="width:100%;display:none">
-
-                <div class="w3-grid w3-section" style="grid-template-columns:repeat(3,1fr); gap:8px;">
-                    <img class="demo w3-opacity w3-hover-opacity-off" src="../images/menu_assets/amuse_bouche.png" alt="Amuse bouche - cucumber melon, milk snow, charred lace." style="width:100%;cursor:pointer" onclick="currentDiv(1)" style="grid-area:1/1">
-                    <img class="demo w3-opacity w3-hover-opacity-off" src="../images/menu_assets/first_course.jpeg" alt="The Island - consists of plants from around the island, rocks from the shore, and barely frozen, filtered seawater that continuously flavors the dish as it melts." style="width:100%;cursor:pointer" onclick="currentDiv(2)" style="grid-area:1/2">
-                    <img class="demo w3-opacity w3-hover-opacity-off" src="../images/menu_assets/breadless_bread_plate.jpg" alt="No bread, savory accompaniments." style="width:100%;cursor:pointer" onclick="currentDiv(3)" style="grid-area:1/3">
-                </div>
-            </div>
-            <script>
-                let slideIndex = 2;
-
-                function currentDiv(n) {
-                    showDivs(slideIndex = n);
-                }
-
-                function showDivs(n) {
-                    const slides = document.querySelectorAll(".mySlides");
-                    const dots = document.querySelectorAll(".demo");
-
-                    if (n > slides.length) {
-                        slideIndex = 1;
-                    }
-
-                    if (n < 1) {
-                        slideIndex = slides.length;
-                    }
-
-                    slides.forEach(slide => {
-                        slide.style.display = "none";
-                    });
-
-                    dots.forEach(dot => {
-                        dot.classList.remove("w3-opacity-off");
-                    });
-
-                    slides[slideIndex - 1].style.display = "block";
-                    dots[slideIndex - 1].classList.add("w3-opacity-off");
-                }
-                
-                showDivs(slideIndex);
-            </script>
-            <div id="plot">
-                <p>
-                    <span class="bolded">Plot |</span> A young couple travels to a remote island to eat at an exclusive restaurant where the chef has prepared a lavish menu, with some 
-                    shocking surprises.
-                </p>
-            </div>
-            <div id="menu_info">
                 <p>$1250 per person</p>
-                <p>Hawthorn Island</p>
-            </div>
+            </header>
+            <section id="images">
+                <img src="../images/menu_assets/amuse_bouche.png" alt="Amuse bouche from The Menu">
+                <img src="../images/menu_assets/breadless_bread_plate.jpg" alt="Breadless bread plate from The Menu">
+                <img src="../images/menu_assets/first_course.jpeg" alt="First course from The Menu">
+            </section>
+            <section id="dishes">
+                <ul>
+                    <li>
+                        <p>Lemon Caviar Served on Raw Oyster with Mignonette</p>
+                    </li>
+                    <li>
+                        <p class="dish-title">Amuse Bouche</p>
+                        <p>Compressed and pickled cucumber melon, milk snow, and charred lace</p>
+                    </li>
+                    <li>
+                        <p class="dish-title">The Island</p>
+                        <p>Raw diver scallop, pickled local seaweeds, and algae</p>
+                    </li>
+                    <li>
+                        <p class="dish-title">Breadless Bread Plate</p>
+                        <p>Savoury oils and emulsions</p>
+                    </li>
+                    <li>
+                        <p class="dish-title">Memory</p>
+                        <p>Marinated grilled chicken thigh, tortillas, green salsa cubes</p>
+                    </li>
+                    <li>
+                        <p class="dish-title">The Mess</p>
+                        <p>Roasted filet, potato confit, seasonal vegetables, beef jus, bone marrow</p>
+                    </li>
+                    <li>
+                        <p>Wild Bergamot and Red Clover Tea</p>
+                    </li>
+                    <li>
+                        <p class="dish-title">Man's Folly</p>
+                        <p>Dungeness crab, fermented yogurt whey, dried sea lettuce, umeboshi, kelp</p>
+                    </li>
+                    <li>
+                        <p class="dish-title">A Special Bite</p>
+                        <p>Slow cooked yolk, whipped lemon creme fraiche, maple emulsion</p>
+                    </li>
+                    <li>
+                        <p class="dish-title">S'more</p>
+                    </li>
+                </ul>
+            </section>
+            <section id="reservation">
+                <a href="../pages/menu_reservation.html">RESERVE A SEAT NOW</a>
+            </section>
         </main>
         <footer>
-            <p>"The Menu." The Movie Database, 2022, <a href="https://www.themoviedb.org/movie/593643-the-menu?language=en-US">Website</a>. Accessed 27 July 2026.</p>
-            <a href="../index.html" class="button">Return to Main</a>
+            
         </footer>
     </body>
 </html>
